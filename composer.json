@@ -1,6 +1,6 @@
 {
   "require": {
-    "phpunit/phpunit": "^7",
+    "phpunit/phpunit": "^12",
     "ext-openssl": "*"
   },
   "autoload": {
@@ -9,7 +9,7 @@
       "Hj\\Tests\\": "tests/Hj/"
     },
     "require-dev": {
-      "phpunit/phpunit": "^7"
+      "phpunit/phpunit": "^12"
     }
   }
 }
